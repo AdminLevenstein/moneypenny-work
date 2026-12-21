@@ -36,6 +36,8 @@ section{padding:72px 0}
 .nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
 .nav ul a{text-decoration:none;color:var(--ink);font-size:.92rem;font-weight:500}
 @media(max-width:700px){.nav ul{display:none}}
+.nav .btn{white-space:nowrap}
+@media(max-width:420px){.logo{font-size:1.05rem}.nav .btn{padding:7px 12px!important;font-size:.8rem!important}}
 </style>
 <header class="nav"><div class="wrap">
 <a class="logo" href="#top">moneypenny<span>.work</span></a>
@@ -185,10 +187,6 @@ section{padding:72px 0}
 .start .card{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.15);color:#fff}
 .start form{display:grid;gap:12px;margin-top:10px}
 .start input,.start textarea,.start select{width:100%;padding:12px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;font:inherit}
-.start select{color-scheme:light;background-color:#fff;color:#111;border:1px solid rgba(255,255,255,.6);cursor:pointer}
-.start select option,.start select optgroup{background-color:#fff;color:#111}
-.start select option:checked{background-color:#dbe7ff;color:#000}
-.start select:focus-visible{outline:2px solid #ffd166;outline-offset:2px}
 .start label{font-size:.85rem;color:#cfdede}
 .start .ok{display:none;padding:14px;border-radius:10px;background:rgba(224,120,106,.2);border:1px solid var(--coral);margin-top:10px}
 </style>
@@ -213,6 +211,13 @@ section{padding:72px 0}
 </div>
 </div></section>
 
+
+<style>
+.totop{position:fixed;right:18px;bottom:18px;z-index:50;display:flex;align-items:center;gap:6px;padding:10px 16px;border-radius:999px;background:var(--ink);color:#fff;font-weight:600;font-size:.85rem;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25);border:2px solid rgba(255,255,255,.25)}
+.totop:hover{background:var(--coral)}
+@media(max-width:600px){.totop{right:12px;bottom:12px;padding:9px 13px}}
+</style>
+<a class="totop" href="#top" aria-label="Go to top">&#8593; Top</a>
 <footer style="padding:28px 0;font-size:.85rem;color:var(--mute)"><div class="wrap">© 2026 Nicholas Levenstein &amp; Co · moneypenny.work · Canggu, Bali · <a href="#top">Top</a></div></footer>
 
 <script>
