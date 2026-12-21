@@ -99,6 +99,9 @@ section{padding:72px 0}
 .mod .wild b{color:#fff;font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:.72rem}
 .mod .wild a{color:#fff;font-weight:600}
 .mod .tag{display:inline-block;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;background:var(--mustard);color:var(--ink);padding:3px 9px;border-radius:999px;margin-bottom:10px;font-weight:600}
+.mod-wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:12px 28px;align-items:center;background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.4)}
+.mod-wide .mod-wide-head h3{font-size:1.25rem;margin:0}
+@media(max-width:700px){.mod-wide{grid-template-columns:1fr}}
 @media(max-width:900px){.grid{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.grid{grid-template-columns:1fr}}
 </style>
@@ -112,7 +115,8 @@ section{padding:72px 0}
 <div class="mod"><span class="tag">Books &amp; Statutory</span><h3>For expat-owned PT PMAs and small entities</h3><p>Monthly reconciliation, annual statements and filings, business/personal splits, run with an independent accountant. The cheapest door in.</p><p class="wild"><b>In the wild:</b> three enterprises across the US and Indonesia, one independent accountant, statutory accounts filed on time. <a href="#money">See the case file ↓</a></p></div>
 <div class="mod"><span class="tag">Community &amp; Events</span><h3>For clubs, meetups and coworking spaces</h3><p>One brief → five event sites and every WhatsApp group, cover image, RSVP counts, member audits. Runs two Bali communities every week.</p><p class="wild"><b>In the wild:</b> <a href="https://baligoldenhour.com" target="_blank" rel="noopener">baligoldenhour.com</a> — a ~225-member AI meetup and a founders’ club, launched Oct 2026. →</p></div>
 <div class="mod"><span class="tag">Family Law Office</span><h3>For families in custody, divorce or family litigation</h3><p>Every document organised, correspondence drafted, deadlines tracked and your lawyers kept in step — so the case keeps moving while life goes on. You and your counsel make every legal decision.</p></div>
-<div class="mod"><span class="tag">Fitness &amp; Security</span><h3>Add-ons</h3><p>A coached 90-day program run through your gym, and an account-and-device security review for anyone who just gave an agent their inbox.</p><p class="wild"><b>In the wild:</b> the security review was built after a real incident on our own machines. <a href="#money">See the case file ↓</a></p></div>
+<div class="mod"><span class="tag">Business &amp; Physical Security</span><h3>For owners and small teams who gave an agent the keys</h3><p>A security review of your accounts, devices and business, plus a practical check of the physical side: premises, access and who holds the keys. Built for anyone who just gave an agent their inbox.</p><p class="wild"><b>In the wild:</b> the security review was built after a real incident on our own machines. <a href="#money">See the case file ↓</a></p></div>
+<div class="mod mod-wide"><div class="mod-wide-head"><span class="tag">Health &amp; Fitness</span><h3>For people who want a coach in their corner</h3></div><p>A coached 90-day program run through your gym: a personal coach agent that keeps your plan, tracks your check-ins and keeps you accountable day to day.</p></div>
 </div>
 </div></section>
 
@@ -202,7 +206,7 @@ section{padding:72px 0}
 <form id="f">
 <div><label for="name">Your name</label><input id="name" name="name" autocomplete="name"></div>
 <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"></div>
-<div><label for="mod">Which module?</label><select id="mod" name="mod"><option>Not sure — start with the Two-Week Briefing</option><option>Fund Office</option><option>Import &amp; E-commerce</option><option>Books &amp; Statutory</option><option>Community &amp; Events</option><option>Family Law Office</option><option>Fitness / Security add-on</option></select></div>
+<div><label for="mod">Which module?</label><select id="mod" name="mod"><option>Not sure — start with the Two-Week Briefing</option><option>Fund Office</option><option>Import &amp; E-commerce</option><option>Books &amp; Statutory</option><option>Community &amp; Events</option><option>Family Law Office</option><option>Business &amp; Physical Security</option><option>Health &amp; Fitness</option></select></div>
 <div><label for="msg">Where does your time go?</label><textarea id="msg" name="msg" rows="4"></textarea></div>
 <button class="btn" type="submit">Request a call</button>
 <div class="ok" id="ok">Thanks — copy that into an email to nick@levenstein.net and we'll take it from there. (This mock-up doesn't send yet.)</div>
