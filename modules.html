@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What we run — Moneypenny</title>
+<meta name="description" content="The businesses Moneypenny runs on its own system, the modules on offer, and case files.">
+<meta property="og:image" content="https://moneypenny.work/hero-preview.jpg">
+<meta property="og:title" content="What we run — Moneypenny">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f4efe4;--paper:#fbf8f1;--teal:#5b9ea0;--teal-d:#3c7f82;--ink:#23312f;--coral:#e0786a;--mustard:#d9a441;--mute:#6b6f6d}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:700;line-height:1.1;margin:0 0 .4em}
+h2{font-size:clamp(1.6rem,3.2vw,2.3rem)}
+a{color:var(--teal-d)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;text-decoration:none;background:var(--coral);color:#fff;border:2px solid var(--coral)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+section{padding:72px 0}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.75rem;font-weight:600;color:var(--teal-d);margin-bottom:10px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<style>
+.nav{position:sticky;top:0;z-index:10;background:rgba(244,239,228,.92);backdrop-filter:blur(6px);border-bottom:1px solid rgba(35,49,47,.08)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+.logo{font-family:Fraunces,serif;font-weight:700;font-size:1.25rem;text-decoration:none;color:var(--ink)}
+.logo span{color:var(--coral)}
+.nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;color:var(--ink);font-size:.92rem;font-weight:500}
+@media(max-width:700px){.nav ul{display:none}}
+.nav .btn{white-space:nowrap}
+@media(max-width:420px){.logo{font-size:1.05rem}.nav .btn{padding:7px 12px!important;font-size:.8rem!important}}
+</style>
+<header class="nav"><div class="wrap">
+<a class="logo" href="index.html">moneypenny<span>.work</span></a>
+<ul><li><a href="index.html">Home</a></li><li><a href="#modules">Modules</a></li><li><a href="#reach">How we reach people</a></li><li><a href="#proof">Proof</a></li></ul>
+<a class="btn" href="index.html#start" style="padding:9px 18px;font-size:.9rem">Meet your Moneypenny</a>
+</div></header>
+
+<div id="top"></div>
+<style>.card{background:var(--paper);border-radius:18px;padding:28px;border:1px solid rgba(35,49,47,.08)}</style>
+<!-- MODULES -->
+<style>
+.mods{background:var(--teal);color:#fff}
+.mods .eyebrow{color:#dff1f1}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+.mod{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:16px;padding:22px}
+.mod h3{font-size:1.1rem;margin-bottom:.3em}
+.mod p{margin:0;font-size:.93rem;color:#eef7f7}
+.mod .wild{margin-top:12px;padding-top:10px;border-top:1px dashed rgba(255,255,255,.35);font-size:.85rem;color:#fff}
+.mod .wild b{color:#fff;font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:.72rem}
+.mod .wild a{color:#fff;font-weight:600}
+.mod .tag{display:inline-block;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;background:var(--mustard);color:var(--ink);padding:3px 9px;border-radius:999px;margin-bottom:10px;font-weight:600}
+.mod-wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:12px 28px;align-items:center;background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.4)}
+.mod-wide .mod-wide-head h3{font-size:1.25rem;margin:0}
+@media(max-width:700px){.mod-wide{grid-template-columns:1fr}}
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+</style>
+<section class="mods" id="modules"><div class="wrap">
+<div class="eyebrow">Modules</div>
+<h2>Built on businesses we already run.</h2>
+<p style="max-width:720px;color:#eef7f7">Every module is an office we operate for ourselves, with the agent that runs it and the person who already checks its work. You get a copy, not an experiment.</p>
+<div class="grid">
+<div class="mod"><span class="tag">Fund Office</span><h3>For emerging fund managers</h3><p>Quarter-end close from exchange statements, fact sheets, investor letters in your voice, allocator research, and an independent trade-rule audit. Proven on our own crypto fund.</p><p class="wild"><b>In the wild:</b> <a href="https://nlcfunds.com" target="_blank" rel="noopener">nlcfunds.com</a> — our own fund: 7-year continuous record, quarterly closes run by agents, audit completed Aug 2026 with an unqualified opinion. →</p></div>
+<div class="mod"><span class="tag">Import &amp; E-commerce</span><h3>For producers selling into the US</h3><p>FDA registration and FSVP, US entity and importer of record, trademark checks, 3PL and customs stack, DTC launch and pricing. Proven on our own Indonesian coffee brand.</p><p class="wild"><b>In the wild:</b> <a href="https://indojackcoffee.com" target="_blank" rel="noopener">indojackcoffee.com</a> — from Indonesian farm to FDA-registered, DUNS-listed US brand, selling direct. →</p></div>
+<div class="mod"><span class="tag">Books &amp; Statutory</span><h3>For small companies in any country</h3><p>Monthly reconciliation, annual statements and filings, business/personal splits, run with an independent accountant. GAAP-compliant books and tax accounting in the United States, and the published accounting rules of whichever country you operate in. The cheapest door in.</p><p class="wild"><b>In the wild:</b> three enterprises across the US and Indonesia, one independent accountant, statutory accounts filed on time. <a href="#money">See the case file ↓</a></p></div>
+<div class="mod"><span class="tag">Community &amp; Events</span><h3>For clubs, meetups and coworking spaces</h3><p>One brief → five event sites and every WhatsApp group, cover image, RSVP counts, member audits. Runs two Bali communities every week.</p><p class="wild"><b>In the wild:</b> <a href="https://baligoldenhour.com" target="_blank" rel="noopener">baligoldenhour.com</a> — a ~225-member AI meetup and a founders’ club, launched Oct 2026. →</p></div>
+<div class="mod"><span class="tag">Family Law Office</span><h3>For families in custody, divorce or family litigation</h3><p>Every document organised, correspondence drafted, deadlines tracked and your lawyers kept in step — so the case keeps moving while life goes on. You and your counsel make every legal decision.</p></div>
+<div class="mod"><span class="tag">Business &amp; Physical Security</span><h3>For owners and small teams who gave an agent the keys</h3><p>A security review of your accounts, devices and business, plus a practical check of the physical side: premises, access and who holds the keys. Built for anyone who just gave an agent their inbox.</p><p class="wild"><b>In the wild:</b> the security review was built after a real incident on our own machines. <a href="#money">See the case file ↓</a></p></div>
+<div class="mod mod-wide"><div class="mod-wide-head"><span class="tag">Health &amp; Fitness</span><h3>For people who want a coach in their corner</h3></div><p>A coached 90-day program run through your gym: a personal coach agent that keeps your plan, tracks your check-ins and keeps you accountable day to day.</p></div>
+</div>
+</div></section>
+
+<!-- HOW WE REACH PEOPLE -->
+<style>
+.reach .story{background:var(--paper);border-left:6px solid var(--coral);border-radius:0 18px 18px 0;padding:26px 30px;margin:26px 0;font-size:1.05rem}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:22px}
+.step{padding:18px;border-radius:14px;background:var(--paper);border:1px solid rgba(35,49,47,.08)}
+.step b{display:block;font-family:Fraunces,serif;font-size:1.6rem;color:var(--teal-d)}
+@media(max-width:800px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="reach" id="reach"><div class="wrap">
+<div class="eyebrow">How we reach people</div>
+<h2>We don't guess who is too important to answer.</h2>
+<div class="story">
+<p style="margin-top:0">Last month we needed to reach a senior adviser who wasn't answering letters or calls. Research turned up the people around him. One name on that list hadn't been contacted yet, so we sent him a short, true note at 11:32 in the morning.</p>
+<p>By 15:23 he had written back and offered to pass it on. Only afterwards did we learn he was a <strong>public company CEO</strong>. If we'd looked him up first, we might have talked ourselves out of sending it.</p>
+<p style="margin-bottom:0;color:var(--mute)">The system doesn't rank people by how intimidating they are. It only asks two things: are they connected, and have we bothered them yet?</p>
+</div>
+<div class="steps">
+<div class="step"><b>1</b><strong>Map the circle.</strong> Agents find the people around the person you need — boards, partners, former colleagues, the journalist who profiled them — and score each one.</div>
+<div class="step"><b>2</b><strong>Write short and true.</strong> One paragraph, in your voice, with a single ask that costs the reader nothing to say yes to.</div>
+<div class="step"><b>3</b><strong>Send in waves.</strong> Twenty a day if needed. Every name, date, bounce and reply in one tracker. One polite nudge, then stop.</div>
+<div class="step"><b>4</b><strong>You approve every word.</strong> Agents research and draft. A person reads. You press send.</div>
+</div>
+<p style="margin-top:22px;color:var(--mute);max-width:720px">We run this from Bali, eleven time zones from New York. It turns out that doesn't matter: a good letter lands in someone's inbox at breakfast whichever side of the world it was written on.</p>
+</div></section>
+
+<!-- PROOF -->
+<style>
+.proof .row{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:24px}
+.stat{text-align:center;background:var(--paper);border-radius:14px;padding:22px 12px;border:1px solid rgba(35,49,47,.08)}
+.stat b{display:block;font-family:Fraunces,serif;font-size:2.1rem;color:var(--coral)}
+.stat span{font-size:.88rem;color:var(--mute)}
+@media(max-width:700px){.proof .row{grid-template-columns:1fr 1fr}}
+</style>
+<section class="proof" id="proof"><div class="wrap">
+<div class="eyebrow">Proof</div>
+<h2>A firm run by agents, in public.</h2>
+<p style="max-width:720px;color:var(--mute)">Our own companies are the demo: a hedge fund, a coffee import brand, an accounting practice, two communities and a long-running family campaign — all run every day on the same system we sell. We publish what works and what doesn't.</p>
+<div class="row">
+<div class="stat"><b>12</b><span>named agents, each with one job and one owner</span></div>
+<div class="stat"><b>7am</b><span>the morning pack lands, every day, nobody typed it</span></div>
+<div class="stat"><b>&lt;4h</b><span>reply time on the note to a public company CEO</span></div>
+<div class="stat"><b>5</b><span>live businesses run on the system you'd get</span></div>
+</div>
+
+<style>
+.case{margin-top:34px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.case .card h3{font-size:1.15rem}
+.case .k{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--teal-d);margin-bottom:8px}
+.case ul{padding-left:1.1em;margin:.5em 0 0}
+@media(max-width:800px){.case{grid-template-columns:1fr}}
+</style>
+<div class="case" id="money">
+<div class="card"><div class="k">The accountant agent</div><h3>One set of eyes on three enterprises.</h3>
+<p>Our accountant agent keeps the books for three enterprises and a household at once, working beside an independent human accountant.</p>
+<ul><li>Revenue and expenses allocated to the right enterprise, line by line</li><li>Business and personal charges split on every card statement</li><li>Each statement re-added to the cent before it is filed</li><li>Every receipt photo from the team's WhatsApp group read and matched to a payment</li></ul></div>
+<div class="card"><div class="k">Case file · December 2026</div><h3>The meter couldn't have used what was bought.</h3>
+<p>Electricity for one of our properties is prepaid. The accountant agent compared 858 receipt photos with photos of the meter and found that more power had been paid for than the connection could physically draw, even running flat out day and night.</p>
+<ul><li>The "receipts" were order screens with no token code, so they proved an order, not a delivery</li><li>Between Rp 5 and 25 million was flagged as never reaching the meter</li><li>The cause is still being established with the power company's records</li><li>Our security agent was then asked to review how payments are requested and proved</li></ul>
+<p style="color:var(--mute);font-size:.9rem">It had gone unnoticed for three months, until an agent read every receipt.</p>
+<p style="margin-bottom:0"><strong>This isn’t theory.</strong> We have already hired and let people go on the evidence our accountant and security agents produced.</p></div>
+</div>
+</div></section>
+
+<style>
+.totop{position:fixed;right:18px;bottom:18px;z-index:50;display:flex;align-items:center;gap:6px;padding:10px 16px;border-radius:999px;background:var(--ink);color:#fff;font-weight:600;font-size:.85rem;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25);border:2px solid rgba(255,255,255,.25)}
+.totop:hover{background:var(--coral)}
+@media(max-width:600px){.totop{right:12px;bottom:12px;padding:9px 13px}}
+</style>
+<a class="totop" href="#top" aria-label="Go to top">&#8593; Top</a>
+<footer style="padding:28px 0;font-size:.85rem;color:var(--mute)"><div class="wrap">© 2026 Nicholas Levenstein &amp; Co · moneypenny.work · Canggu, Bali · <a href="#top">Top</a></div></footer>
+
+</body>
+</html>
