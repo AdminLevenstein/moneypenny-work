@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Moneypenny: you call the moves. We supply the legion.</title>
 <meta name="description" content="We staff your firm with experienced people and the AI agents they run. A few commanders, then the work of thousands.">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>html,body{margin:0;padding:0;background:#fff;}#mp section[id]{scroll-margin-top:64px;}</style>
 </head>
 <body>
@@ -47,7 +49,9 @@
  border-bottom:1px solid var(--line);backdrop-filter:saturate(170%) blur(9px);}
 #mp .mp-nav .mp-wrap{display:flex;align-items:center;gap:22px;height:64px;}
 #mp .mp-logo{font-family:var(--disp);font-size:1.02rem;font-weight:600;letter-spacing:.015em;color:var(--ink);display:flex;align-items:center;gap:10px;font-stretch:80%;}
-#mp .mp-logo i{width:10px;height:10px;border-radius:50%;background:var(--terra);display:block;}
+#mp .mp-logo{gap:12px;flex:none;}#mp .mp-logo img{display:block;max-width:none;}#mp .mp-logo-m{width:39px;height:40px;}#mp .mp-logo-n{width:156px;height:14px;}
+@media (max-width:520px){#mp .mp-logo{gap:9px;}#mp .mp-logo-m{width:33px;height:34px;}#mp .mp-logo-n{width:112px;height:10px;}}
+@media (max-width:359px){#mp .mp-logo-n{width:90px;height:8px;}}
 #mp .mp-navlinks{margin-left:auto;display:flex;gap:26px;font-size:.88rem;color:var(--body);}
 #mp .mp-navlinks a:hover{color:var(--terra);text-decoration:underline;text-underline-offset:4px;}
 #mp .mp-navcta{font-size:.84rem;background:var(--ink);color:#fff;padding:10px 17px;border-radius:2px;font-weight:500;}
@@ -716,7 +720,7 @@
 <div class="mp-prog"><i></i></div>
 <div class="mp-grain"></div>
 <div class="mp-nav"><div class="mp-wrap">
-  <a class="mp-logo" href="#mp"><i></i>MONEYPENNY</a>
+  <a class="mp-logo" href="#mp" aria-label="Moneypenny, home"><img class="mp-logo-m" src="/logo-mark.png" width="39" height="40" alt=""><img class="mp-logo-n" src="/logo-name.png" width="156" height="14" alt="Moneypenny"></a>
   <nav class="mp-navlinks">
     <a href="#mp-desk">What we do</a>
     <a href="#mp-services">How it works</a>
